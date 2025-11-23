@@ -1,0 +1,6 @@
+framework module Pods_Fleeting {
+  umbrella header "Pods-Fleeting-umbrella.h"
+
+  export *
+  module * { export * }
+}
